@@ -1,0 +1,10 @@
+torch>=2.0.0
+transformers>=4.45.0
+accelerate>=0.21.0
+datasets>=2.14.0
+wandb>=0.16.0
+boto3>=1.28.0
+# human-eval must be installed separately (see setup instructions below):
+#   pip install human-eval
+# Then uncomment the exec line in:
+#   $(pip show human-eval | grep Location)/human_eval/execution.py
